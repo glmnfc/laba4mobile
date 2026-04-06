@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Город</string>
+    <string name="city_name">Петропавловск-Камчатский</string>
+    <string name="home_title">Главная</string>
+    <string name="categories_title">Категории</string>
+    <string name="settings_title">Настройки</string>
+    <string name="about_title">О приложении</string>
+    <string name="about_text">Приложение «Город» помогает выбрать интересные места Петропавловска-Камчатского: от кофеен и ресторанов до парков и семейных локаций.</string>
+    <string name="drawer_open">Открыть меню</string>
+    <string name="back">Назад</string>
+    <string name="categories_subtitle">Выберите категорию рекомендаций</string>
+    <string name="home_subtitle">Быстрые рекомендации по городу</string>
+    <string name="settings_stub">Здесь могут быть настройки приложения.</string>
+    <string name="place_details_title">Подробнее о месте</string>
+    <string name="not_found">Контент не найден</string>
+
+    <string name="category_coffee">Кофейни</string>
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_kids">Для детей</string>
+    <string name="category_parks">Парки</string>
+    <string name="category_malls">Торговые центры</string>
+
+    <string name="coffee_1_name">Камчатка Coffee</string>
+    <string name="coffee_1_desc">Уютная кофейня в центре с авторскими напитками и выпечкой.</string>
+    <string name="coffee_2_name">Вулкан Эспрессо Бар</string>
+    <string name="coffee_2_desc">Быстрый кофе с собой рядом с деловым кварталом.</string>
+    <string name="coffee_3_name">Северный Капучино</string>
+    <string name="coffee_3_desc">Спокойное место для работы и встреч, есть розетки и Wi-Fi.</string>
+    <string name="coffee_4_name">Морская Пенка</string>
+    <string name="coffee_4_desc">Кофейня с видом на бухту и сезонными десертами.</string>
+    <string name="coffee_5_name">Роастерия на Набережной</string>
+    <string name="coffee_5_desc">Свежая обжарка, фильтр-кофе и зерно с собой.</string>
+
+    <string name="rest_1_name">Рыбный Дом</string>
+    <string name="rest_1_desc">Локальная морская кухня: краб, гребешок и уха по-камчатски.</string>
+    <string name="rest_2_name">Тайга Гриль</string>
+    <string name="rest_2_desc">Мясные блюда и семейные ужины в современном интерьере.</string>
+    <string name="rest_3_name">Бухта Вкуса</string>
+    <string name="rest_3_desc">Панорамный зал и разнообразное меню для компаний.</string>
+    <string name="rest_4_name">Камчатский Берег</string>
+    <string name="rest_4_desc">Ресторан с акцентом на северные продукты и локальные рецепты.</string>
+    <string name="rest_5_name">Городская Траттория</string>
+    <string name="rest_5_desc">Европейская кухня и детское меню, удобна для семей.</string>
+
+    <string name="kids_1_name">Научный центр «Океан»</string>
+    <string name="kids_1_desc">Интерактивные зоны, где детям интересно изучать природу и море.</string>
+    <string name="kids_2_name">Детский парк «Лучики»</string>
+    <string name="kids_2_desc">Игровые площадки, батуты и безопасные маршруты для прогулок.</string>
+    <string name="kids_3_name">Семейный клуб «Снегирь»</string>
+    <string name="kids_3_desc">Творческие мастер-классы, детские праздники и кружки.</string>
+    <string name="kids_4_name">Камчатский кукольный театр</string>
+    <string name="kids_4_desc">Спектакли для малышей и школьников по выходным.</string>
+    <string name="kids_5_name">Центр активного отдыха «Полюс»</string>
+    <string name="kids_5_desc">Лазалки, лабиринты и спортивные секции для детей.</string>
+
+    <string name="park_1_name">Набережная Авачинской бухты</string>
+    <string name="park_1_desc">Прогулочная зона у воды с обзорными точками и кафе.</string>
+    <string name="park_2_name">Парк Победы</string>
+    <string name="park_2_desc">Зеленые аллеи, лавочки и пространство для спокойного отдыха.</string>
+    <string name="park_3_name">Смотровая Никольской сопки</string>
+    <string name="park_3_desc">Популярное место с панорамой города и вулканов.</string>
+    <string name="park_4_name">Экопарк «Кедровый»</string>
+    <string name="park_4_desc">Маршруты для прогулок и пробежек в природной зоне.</string>
+    <string name="park_5_name">Сквер Моряков</string>
+    <string name="park_5_desc">Компактный городской сквер для короткого отдыха в центре.</string>
+
+    <string name="mall_1_name">ТРЦ «Планета»</string>
+    <string name="mall_1_desc">Магазины, фудкорт и семейные развлечения в одном месте.</string>
+    <string name="mall_2_name">ТЦ «Меридиан»</string>
+    <string name="mall_2_desc">Удобный торговый центр с супермаркетом и сервисами.</string>
+    <string name="mall_3_name">ТРК «Камчатка Сити»</string>
+    <string name="mall_3_desc">Шопинг, кино и сезонные мероприятия для всей семьи.</string>
+    <string name="mall_4_name">Галерея «Север»</string>
+    <string name="mall_4_desc">Модные магазины и кафе для встреч после покупок.</string>
+    <string name="mall_5_name">ТЦ «Порт»</string>
+    <string name="mall_5_desc">Компактный центр рядом с транспортной развязкой.</string>
+</resources>

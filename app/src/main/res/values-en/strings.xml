@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">City</string>
+    <string name="city_name">Petropavlovsk-Kamchatsky</string>
+    <string name="home_title">Home</string>
+    <string name="categories_title">Categories</string>
+    <string name="settings_title">Settings</string>
+    <string name="about_title">About</string>
+    <string name="about_text">The My City app helps you choose interesting places in Petropavlovsk-Kamchatsky: from coffee shops and restaurants to parks and family locations.</string>
+    <string name="drawer_open">Open menu</string>
+    <string name="back">Back</string>
+    <string name="categories_subtitle">Choose a recommendation category</string>
+    <string name="home_subtitle">Quick city recommendations</string>
+    <string name="settings_stub">App settings can be placed here.</string>
+    <string name="place_details_title">Place details</string>
+    <string name="not_found">Content not found</string>
+
+    <string name="category_coffee">Coffee shops</string>
+    <string name="category_restaurants">Restaurants</string>
+    <string name="category_kids">For kids</string>
+    <string name="category_parks">Parks</string>
+    <string name="category_malls">Shopping malls</string>
+
+    <string name="coffee_1_name">Kamchatka Coffee</string>
+    <string name="coffee_1_desc">A cozy downtown coffee shop with signature drinks and pastries.</string>
+    <string name="coffee_2_name">Volcano Espresso Bar</string>
+    <string name="coffee_2_desc">Quick takeaway coffee near the business district.</string>
+    <string name="coffee_3_name">Northern Cappuccino</string>
+    <string name="coffee_3_desc">A calm place for work and meetings with sockets and Wi-Fi.</string>
+    <string name="coffee_4_name">Sea Foam</string>
+    <string name="coffee_4_desc">Coffee shop with a bay view and seasonal desserts.</string>
+    <string name="coffee_5_name">Roastery on the Embankment</string>
+    <string name="coffee_5_desc">Fresh roasting, filter coffee, and beans to go.</string>
+
+    <string name="rest_1_name">Fish House</string>
+    <string name="rest_1_desc">Local seafood cuisine: crab, scallop, and Kamchatka-style fish soup.</string>
+    <string name="rest_2_name">Taiga Grill</string>
+    <string name="rest_2_desc">Meat dishes and family dinners in a modern interior.</string>
+    <string name="rest_3_name">Flavor Bay</string>
+    <string name="rest_3_desc">Panoramic hall and diverse menu for groups.</string>
+    <string name="rest_4_name">Kamchatka Coast</string>
+    <string name="rest_4_desc">Restaurant focused on northern ingredients and local recipes.</string>
+    <string name="rest_5_name">City Trattoria</string>
+    <string name="rest_5_desc">European cuisine and kids menu, convenient for families.</string>
+
+    <string name="kids_1_name">Ocean Science Center</string>
+    <string name="kids_1_desc">Interactive zones where kids can explore nature and the sea.</string>
+    <string name="kids_2_name">Luchiki Kids Park</string>
+    <string name="kids_2_desc">Playgrounds, trampolines, and safe walking routes.</string>
+    <string name="kids_3_name">Snegir Family Club</string>
+    <string name="kids_3_desc">Creative workshops, kids events, and hobby groups.</string>
+    <string name="kids_4_name">Kamchatka Puppet Theater</string>
+    <string name="kids_4_desc">Weekend performances for toddlers and schoolchildren.</string>
+    <string name="kids_5_name">Polyus Active Center</string>
+    <string name="kids_5_desc">Climbing zones, labyrinths, and sports activities for kids.</string>
+
+    <string name="park_1_name">Avacha Bay Embankment</string>
+    <string name="park_1_desc">Waterfront promenade with viewpoints and cafes.</string>
+    <string name="park_2_name">Victory Park</string>
+    <string name="park_2_desc">Green alleys, benches, and space for a calm rest.</string>
+    <string name="park_3_name">Nikolskaya Sopka Viewpoint</string>
+    <string name="park_3_desc">Popular spot with panoramic views of the city and volcanoes.</string>
+    <string name="park_4_name">Kedrovy Eco Park</string>
+    <string name="park_4_desc">Routes for walking and jogging in a natural area.</string>
+    <string name="park_5_name">Sailors Square</string>
+    <string name="park_5_desc">Compact city square for a short break in the center.</string>
+
+    <string name="mall_1_name">Planeta Mall</string>
+    <string name="mall_1_desc">Shops, food court, and family entertainment in one place.</string>
+    <string name="mall_2_name">Meridian Mall</string>
+    <string name="mall_2_desc">Convenient shopping center with a supermarket and services.</string>
+    <string name="mall_3_name">Kamchatka City Mall</string>
+    <string name="mall_3_desc">Shopping, cinema, and seasonal events for the whole family.</string>
+    <string name="mall_4_name">Sever Gallery</string>
+    <string name="mall_4_desc">Fashion stores and cafes for meetings after shopping.</string>
+    <string name="mall_5_name">Port Mall</string>
+    <string name="mall_5_desc">Compact center near a major transport junction.</string>
+</resources>
